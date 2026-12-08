@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SIGAP Kebutuhan CRM</title>
+  <meta name="description" content="Aplikasi wawancara kebutuhan pengguna CRM & Kanal Penjualan">
+  <meta name="theme-color" content="#2B2C30">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="preconnect" href="https://script.google.com" crossorigin>
+  <link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=1.0.0">
+</head>
+<body>
+  <div id="muat" aria-hidden="true"></div>
+  <div class="toast-wadah" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Layar masuk -->
+  <main id="layar-masuk" class="masuk" hidden>
+    <div class="bentuk" style="width:260px;height:260px;left:-60px;top:-40px"></div>
+    <div class="bentuk b2" style="width:180px;height:180px;right:8%;bottom:10%"></div>
+    <div class="bentuk" style="width:120px;height:120px;right:-30px;top:18%"></div>
+    <div class="masuk-kartu">
+      <img class="logo" src="assets/logo-sbi.png" alt="Logo SBI">
+      <h1 id="masuk-judul">SIGAP Kebutuhan CRM</h1>
+      <p class="sub" id="masuk-sub">Sistem Pengumpulan Kebutuhan Pengguna</p>
+      <div id="gsi" aria-label="Masuk dengan Google"></div>
+      <p class="catat" id="masuk-catat">Hanya untuk Admin pewawancara terdaftar</p>
+      <div id="masuk-galat"></div>
+      <div class="masuk-alt">
+        <button type="button" class="tautan" id="tb-darurat">Masuk dengan akses darurat</button>
+        <form class="form-darurat" id="form-darurat" hidden autocomplete="off">
+          <div><label class="lbl" for="d-user">Nama pengguna</label><input class="inp" id="d-user" name="username" required autocomplete="username"></div>
+          <div><label class="lbl" for="d-pass">Kata sandi</label><input class="inp" id="d-pass" name="password" type="password" required autocomplete="current-password"></div>
+          <button class="tb tb-utama tb-penuh" type="submit" id="d-kirim">Masuk</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Kerangka aplikasi -->
+  <div id="aplikasi" class="shell" hidden>
+    <aside class="sidebar" aria-label="Navigasi utama">
+      <div class="merek">
+        <div class="lencana-logo"><img src="assets/logo-mark.png" alt=""></div>
+        <div><b id="nama-app">SIGAP Kebutuhan</b><small>CRM &amp; Sales Channel</small></div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="bawah">
+        <div class="pengguna"><span class="av" id="av-saya">A</span><div><b id="nama-saya">Admin</b><small id="email-saya"></small></div></div>
+        <button class="tb-keluar" type="button" data-keluar><svg class="ik" aria-hidden="true"><use href="#i-keluar"/></svg>Keluar</button>
+      </div>
+    </aside>
+    <div class="utama">
+      <header class="topbar">
+        <img src="assets/logo-mark.png" alt="">
+        <b id="judul-topbar">SIGAP Kebutuhan</b>
+        <a class="tb-ikon" href="#/wawancara/baru" aria-label="Wawancara baru"><svg class="ik" aria-hidden="true"><use href="#i-plus"/></svg></a>
+        <button class="tb-ikon" type="button" data-keluar aria-label="Keluar"><svg class="ik" aria-hidden="true"><use href="#i-keluar"/></svg></button>
+      </header>
+      <main id="isi" tabindex="-1"></main>
+    </div>
+    <nav class="navbawah" id="navbawah" aria-label="Navigasi bawah"></nav>
+  </div>
+
+  <noscript>Aplikasi ini memerlukan JavaScript.</noscript>
+  <script src="js/config.js?v=1.0.0"></script>
+  <script src="js/ikon.js?v=1.0.0"></script>
+  <script src="js/templat-pdf.js?v=1.0.0"></script>
+  <script src="js/inti.js?v=1.0.0"></script>
+  <script src="js/grafik.js?v=1.0.0"></script>
+  <script src="js/hal-utama.js?v=1.0.0"></script>
+  <script src="js/hal-wawancara.js?v=1.0.0"></script>
+  <script src="js/hal-rekap.js?v=1.0.0"></script>
+  <script src="js/hal-pengaturan.js?v=1.0.0"></script>
+  <script src="js/app.js?v=1.0.0"></script>
+</body>
+</html>
